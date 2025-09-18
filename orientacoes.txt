@@ -1,0 +1,16 @@
+1 . Instalar o software nmap
+
+2 . Agora, vamos criar um "ambiente virtual". Isso isola as bibliotecas que nosso 
+projeto precisa do resto do sistema, o que é uma boa prática.
+
+	python -m venv venv
+
+3 . Ative o ambiente virtual:
+	.\venv\Scripts\Activate.ps1
+
+4 . Agora, vamos instalar as bibliotecas Python que precisamos:
+	pip install python-nmap requests
+	pip install tqdm
+
+5 .  Execute o codigo 
+	python analisador.py
